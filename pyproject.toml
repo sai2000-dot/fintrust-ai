@@ -1,0 +1,19 @@
+[project]
+name = "fintrust-ai"
+version = "0.1.0"
+description = "An evaluation-driven financial AI system for evidence-grounded numerical reasoning and trustworthy question answering."
+readme = "README.md"
+authors = [
+    { name = "Saivenkat Sangepu", email = "saisangepu2000@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+fintrust-ai = "fintrust_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
